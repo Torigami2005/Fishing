@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from PyQt6.QtWidgets import QMainWindow, QApplication
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QIcon
@@ -7,6 +9,11 @@ import threading
 import cv2, pyautogui, numpy, keyboard
 import json
 import ctypes
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 
 from modules.SimpleComponents import Button, Label
 from modules.GlobalVariables import *
